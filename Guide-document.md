@@ -1,0 +1,1 @@
+https://itd-nextdimension.github.io/copilot-app-manual/lab-manual/#zh-s2-2
